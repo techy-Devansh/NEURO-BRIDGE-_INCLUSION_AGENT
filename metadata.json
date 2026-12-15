@@ -1,0 +1,6 @@
+{
+  "name": "NeuroBridge AI",
+  "description": "SAP Hackfest 2026 — A multi-agent inclusion platform that meets neurodivergent talent where they work best, built for SAP SuccessFactors, SAP BTP, and SAP Joule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
