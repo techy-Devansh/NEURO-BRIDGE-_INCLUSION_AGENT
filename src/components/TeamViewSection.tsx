@@ -18,7 +18,7 @@ export function TeamViewSection({ onSelectView }: TeamViewSectionProps) {
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-6">
             <p className="font-mono text-xs font-medium tracking-wider text-[#B45309]">
-              SAP Hackfest 2026 — Internal Round · Theme 2
+              SAP Hackfest 2026 · Theme · Inclusive Workforce
             </p>
             <h1 className="mt-2 font-serif text-3xl font-medium tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
               Meet the NeuroBridge AI team.

@@ -124,7 +124,7 @@ export function SapAlignmentSection({ onInspectAgent }: SapAlignmentSectionProps
               </p>
             </div>
             <p className="mt-6 border-t border-[#22304A] pt-4 font-mono text-xs text-slate-400">
-              Theme 2 · Inclusive Workforce · SAP Hackfest 2026
+              Theme · Inclusive Workforce · SAP Hackfest 2026
             </p>
           </div>
         </div>

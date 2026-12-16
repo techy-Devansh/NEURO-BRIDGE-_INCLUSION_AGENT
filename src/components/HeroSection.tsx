@@ -29,11 +29,11 @@ export function HeroSection({ onSelectView }: HeroSectionProps) {
         <div className="relative mx-auto max-w-[1200px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
           {/* Unboxed editorial metadata strip */}
           <div className="mb-7 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-medium tracking-wide text-slate-300">
-            <span className="font-mono text-[#FBBF24]">SAP Hackfest 2026 — Internal Round</span>
+            <span className="font-mono text-[#FBBF24]">SAP Hackfest 2026</span>
             <span aria-hidden="true" className="text-slate-500">
               ·
             </span>
-            <span>Theme 2</span>
+            <span>Theme</span>
             <span aria-hidden="true" className="text-slate-500">
               ·
             </span>

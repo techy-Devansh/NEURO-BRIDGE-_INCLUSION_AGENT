@@ -71,7 +71,7 @@ export const VIEW_ORDER: ViewMeta[] = [
     figure: 'Team',
     title: 'Meet the Team',
     shortLabel: 'Team',
-    summary: 'The multidisciplinary SAP Hackfest 2026 Internal Round team behind NeuroBridge AI.',
+    summary: 'The multidisciplinary SAP Hackfest 2026 team behind NeuroBridge AI.',
   },
 ];
 

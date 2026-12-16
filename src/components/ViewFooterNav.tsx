@@ -60,7 +60,7 @@ export function ViewFooterNav({ activeView, onSelectView }: ViewFooterNavProps) 
           <div>
             <p className="font-serif text-lg font-semibold text-white">NeuroBridge AI</p>
             <p className="mt-1 text-xs text-slate-400">
-              SAP Hackfest 2026 — Internal Round · Theme 2 · Inclusive Workforce
+              SAP Hackfest 2026 · Theme · Inclusive Workforce
             </p>
           </div>
 
